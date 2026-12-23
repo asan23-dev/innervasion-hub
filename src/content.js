@@ -60,7 +60,7 @@ export const family = [
     "Giving back",
     "Talent discovery, training and a route into work.",
     "var(--green)",
-    "#foundation",
+    "https://artsforimpactfoundation.org",
   ],
 ];
 export const stats = [

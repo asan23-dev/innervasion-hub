@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { releases, artists, services, family, stats } from "./content.js";
 import cjid from "./assets/cjid.png";
-import innervasionProfile from "./assets/innervasion-profile.jpg";
 
 const Logo = ({ size }) => (
   <svg viewBox="0 0 400 400" width={size} height={size} aria-hidden="true">
@@ -328,7 +327,6 @@ export default function App() {
         <section
           id="home"
           className="hero wrap"
-          style={{ "--hero-image": `url(${innervasionProfile})` }}
         >
           <div>
             <p className="eyebrow">Stories for the inner journey</p>
@@ -450,9 +448,15 @@ export default function App() {
                 const Tag = href ? "a" : "div";
                 return (
                   <Tag
-                    className="fam"
+                    className={`fam${href?.startsWith("https://") ? " external-link" : ""}`}
                     key={n}
                     href={href}
+                    target={href?.startsWith("https://") ? "_blank" : undefined}
+                    rel={
+                      href?.startsWith("https://")
+                        ? "noopener noreferrer"
+                        : undefined
+                    }
                     style={{ borderColor: href ? color : undefined }}
                   >
                     <small style={{ color }}>{s.toUpperCase()}</small>
@@ -468,7 +472,17 @@ export default function App() {
         <section id="foundation" className="dark">
           <div className="wrap band split">
             <div>
-              <p>Arts for Impact Foundation</p>
+              <p>
+                <a
+                  className="foundation-link"
+                  href="https://artsforimpactfoundation.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visit the Arts for Impact Foundation website (opens in a new tab)"
+                >
+                  Arts for Impact Foundation <span aria-hidden="true">↗</span>
+                </a>
+              </p>
               <h2>Discover your voice</h2>
               <p>
                 We find and train young creative talent, then open a route into
