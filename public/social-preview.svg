@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1E1B3A"/>
+  <circle cx="1050" cy="80" r="300" fill="#2A2650"/>
+  <circle cx="1050" cy="80" r="230" fill="none" stroke="#D4A23A" stroke-width="3" opacity=".7"/>
+  <g transform="translate(105 115)">
+    <path d="M0 170 145 25l145 145M85 240l60 60 60-60" fill="none" stroke="#D4A23A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52 49h35v168H52zm181 0h35v168h-35zM105 145h80v24h-80zM125 70h50v175h-50z" fill="#F6F1E7"/>
+    <path d="m150 132 20 20-20 20-20-20z" fill="#D4A23A"/>
+  </g>
+  <g fill="#F6F1E7" font-family="Arial,sans-serif">
+    <text x="105" y="440" font-size="34" letter-spacing="7" fill="#D4A23A">INNERVASION HUB</text>
+    <text x="105" y="510" font-size="58" font-weight="700">African stories.</text>
+  </g>
+</svg>
